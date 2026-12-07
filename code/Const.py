@@ -1,0 +1,12 @@
+# C
+COLOR_BLACK = (0, 0, 0)
+COLOR_ORANGE = (255, 165, 0)
+COLOR_RED = (255, 0, 0)
+
+# M
+MENU_OPTION = ('JOGAR',
+               'SAIR')
+
+# W
+WIN_WIDTH = 1372
+WIN_HEIGHT = 980
